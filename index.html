@@ -1,47 +1,147 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Emon / suromadu — Developer Page</title>
-<meta name="description" content="Developer page Emon (suromadu): aplikasi Android, bot, dan proyek software open/public.">
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emon / suromadu — Developer Portfolio & Notes</title>
+<meta name="description" content="Portofolio dan catatan developer Emon (suromadu): aplikasi Android, bot WhatsApp, web proxy, dan proyek software nonkomersial.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(160deg,#fff7ed,#fdf2f8 45%,#ecfeff);color:#334155}
-.wrap{max-width:960px;margin:auto;padding:28px 18px 56px}
-.hero{background:rgba(255,255,255,.82);border:1px solid #fde68a;border-radius:24px;padding:30px;box-shadow:0 12px 35px rgba(217,119,6,.12)}
-.badge{display:inline-block;background:#fef3c7;color:#92400e;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700}
-h1{margin:14px 0 6px;font-size:clamp(30px,6vw,48px);color:#0f766e}
-.sub{font-size:17px;line-height:1.65}.links a,.card a{color:#be185d;font-weight:700;text-decoration:none}.links a{margin-right:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
-.card{background:rgba(255,255,255,.9);border:1px solid #e2e8f0;border-radius:20px;padding:20px;box-shadow:0 8px 24px rgba(100,116,139,.10)}
-.card h2{margin:0 0 8px;color:#0f766e;font-size:21px}.tag{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#d97706}
-.card p{line-height:1.6}footer{margin-top:28px;text-align:center;color:#64748b;font-size:14px;line-height:1.6}
-</style></head><body><main class="wrap">
-<section class="hero"><span class="badge">Developer Page</span>
-<h1>Emon / suromadu</h1>
-<p class="sub">Halo! Saya developer indie dari Surabaya yang membangun aplikasi Android, bot, dan tools web kecil yang dipakai nyata. Halaman ini adalah rumah publik untuk proyek-proyek software saya — aplikasi baru akan dipublish di sini.</p>
-<p class="links"><a href="https://github.com/suromadu">GitHub: @suromadu</a></p></section>
+:root{--ink:#334155;--muted:#64748b;--teal:#0f766e;--pink:#be185d;--amber:#d97706;--card:rgba(255,255,255,.88);--line:#e7e5e4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);
+background:linear-gradient(160deg,#fff7ed 0%,#fdf2f8 45%,#ecfeff 100%);min-height:100vh}
+a{color:var(--pink);font-weight:700;text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(255,251,245,.85);border-bottom:1px solid var(--line)}
+nav .inner{max-width:1020px;margin:auto;padding:12px 18px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .brand{font-weight:900;color:var(--teal);margin-right:auto}
+nav a{color:var(--ink);font-weight:600;font-size:15px}
+.wrap{max-width:1020px;margin:auto;padding:34px 18px 64px}
+.hero{display:grid;grid-template-columns:1.4fr .6fr;gap:24px;align-items:center;background:var(--card);
+border:1px solid #fde68a;border-radius:28px;padding:34px;box-shadow:0 16px 40px rgba(217,119,6,.13);
+animation:rise .6s ease both}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:26px}}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:800}
+h1{margin:14px 0 8px;font-size:clamp(32px,6vw,54px);line-height:1.05;color:var(--teal)}
+.lead{font-size:17px;line-height:1.7;margin:0 0 18px}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:11px 18px;border-radius:999px;margin-right:10px}
+.btn.alt{background:#fff;color:var(--pink);border:1px solid #fbcfe8}
+.avatar{width:170px;height:170px;margin:auto;border-radius:36px;display:grid;place-items:center;font-size:76px;
+background:linear-gradient(145deg,#99f6e4,#fbcfe8 60%,#fde68a);box-shadow:inset 0 0 0 6px rgba(255,255,255,.55)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px;text-align:center}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px}
+.stats b{display:block;font-size:20px;color:var(--teal)}.stats span{font-size:12px;color:var(--muted)}
+section{margin-top:44px;animation:rise .6s ease both}
+h2.title{font-size:28px;color:var(--teal);margin:0 0 6px}
+p.intro{color:var(--muted);line-height:1.65;margin:0 0 18px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;
+box-shadow:0 10px 26px rgba(100,116,139,.10);transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(100,116,139,.16)}
+.tag{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--amber)}
+.card h3{margin:8px 0;color:var(--teal);font-size:21px}
+.card p{line-height:1.65;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid #fbcfe8;color:var(--pink);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:700}
+.post{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:6px 22px;margin-bottom:14px}
+.post summary{cursor:pointer;padding:16px 0;font-weight:800;color:var(--teal);font-size:18px;list-style:none}
+.post summary::-webkit-details-marker{display:none}
+.post summary::after{content:"＋";float:right;color:var(--pink)}
+.post[open] summary::after{content:"－"}
+.post .meta{font-size:13px;color:var(--muted);font-weight:600}
+.post p{line-height:1.75;margin:0 0 16px}
+footer{margin-top:48px;text-align:center;color:var(--muted);font-size:14px;line-height:1.7}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="inner">
+<span class="brand">Emon / suromadu</span>
+<a href="#proyek">Proyek</a><a href="#catatan">Catatan</a><a href="#keahlian">Keahlian</a>
+<a href="https://github.com/suromadu">GitHub</a>
+</div></nav>
 
-<section class="grid">
-<article class="card"><div class="tag">Android · Open source</div><h2>🎵 PulseEQ</h2>
+<main class="wrap">
+<header class="hero">
+<div>
+<span class="badge">Developer Portfolio · Mini Blog</span>
+<h1>Halo, saya Emon.</h1>
+<p class="lead">Developer indie dari Surabaya. Saya membangun aplikasi Android, bot, dan tools web kecil yang dipakai nyata — dari pemutar musik, sistem kasir dan pemesanan, aplikasi pasangan, sampai bot WhatsApp yang berjalan 24 jam. Halaman statis ini portofolio sekaligus catatan perjalanan membangunnya. Aplikasi baru akan dipublish di sini.</p>
+<a class="btn" href="#proyek">Lihat proyek</a>
+<a class="btn alt" href="https://github.com/suromadu">GitHub @suromadu</a>
+<div class="stats">
+<div><b>5+</b><span>aplikasi &amp; bot</span></div>
+<div><b>Android</b><span>fokus utama</span></div>
+<div><b>24 jam</b><span>bot berjalan</span></div>
+</div>
+</div>
+<div class="avatar" aria-hidden="true">👨‍💻</div>
+</header>
+
+<section id="proyek">
+<h2 class="title">Proyek &amp; Aplikasi</h2>
+<p class="intro">Semua dibangun bertahap, diuji di HP sungguhan, dan diperbaiki dari masukan pemakai. Sebagian open/public di GitHub.</p>
+<div class="grid">
+<article class="card"><div class="tag">Android · Open source</div><h3>🎵 PulseEQ</h3>
 <p>Pemutar musik Android dengan equalizer 5-band dan preset seperti Bass Boost. Dibangun dan dirilis lewat GitHub Actions.</p>
-<p><a href="https://github.com/suromadu/PulseEQ">Lihat repo PulseEQ →</a></p></article>
+<p><a href="https://github.com/suromadu/PulseEQ">Repo PulseEQ →</a></p></article>
 
-<article class="card"><div class="tag">Android · Ordering app</div><h2>🍲 RajaRasa App</h2>
-<p>Aplikasi pemesanan Android dengan menu live, status pesanan, struk digital, dan update popup dari GitHub Releases. Bagian dari sistem kasir + bot pemesanan yang saya bangun.</p>
-<p><a href="https://github.com/suromadu/RajaRasa-App">Lihat repo &amp; rilis →</a></p></article>
+<article class="card"><div class="tag">Android · Ordering app</div><h3>🍲 RajaRasa App</h3>
+<p>Aplikasi pemesanan Android: menu live, status pesanan, struk digital dari kasir, dan popup update dari GitHub Releases.</p>
+<p><a href="https://github.com/suromadu/RajaRasa-App">Repo &amp; rilis →</a></p></article>
 
-<article class="card"><div class="tag">Android · Cashier</div><h2>🧾 Kasir Raja Rasa</h2>
-<p>Aplikasi kasir Android: keranjang, tunai/QRIS, kelola menu, struk PNG, dan notifikasi pesanan masuk di background.</p>
+<article class="card"><div class="tag">Android · Cashier</div><h3>🧾 Kasir Raja Rasa</h3>
+<p>Aplikasi kasir Android: keranjang, tunai/QRIS, kelola menu dan harga, struk PNG, notifikasi pesanan masuk di background.</p>
 <p><a href="https://github.com/suromadu/RajaRasa-App">Bagian dari RajaRasa App →</a></p></article>
 
-<article class="card"><div class="tag">Android · Couples app</div><h2>💕 The Bojo</h2>
-<p>Aplikasi pasangan yang transparan dan konsensual: lokasi bersama, Find My Phone, chat, album foto bersama, dan video call P2P dengan efek percantik.</p></article>
+<article class="card"><div class="tag">Android · Couples app</div><h3>💕 The Bojo</h3>
+<p>Aplikasi pasangan yang transparan dan konsensual: lokasi bersama, Find My Phone, chat, album foto bersama, minta foto, dan video call P2P dengan efek percantik.</p></article>
 
-<article class="card"><div class="tag">Bot · Web</div><h2>🤖 WhatsApp Bot + Web Proxy</h2>
-<p>Bot WhatsApp linked-device dengan perintah utilitas (cuaca, jadwal sholat, bioskop, stiker, teks-ke-suara) plus web proxy pribadi, berjalan 24 jam di server Singapore.</p>
+<article class="card"><div class="tag">Bot · Web</div><h3>🤖 WhatsApp Bot + Web Proxy</h3>
+<p>Bot WhatsApp linked-device dengan perintah utilitas — cuaca, jadwal sholat, bioskop, stiker, teks-ke-suara — plus web proxy pribadi, berjalan 24 jam.</p>
 <p><a href="https://mybot.is-an.ai">mybot.is-an.ai →</a></p></article>
 
-<article class="card"><div class="tag">Segera</div><h2>🚀 Aplikasi berikutnya</h2>
-<p>Saya terus membuat aplikasi kecil baru. Setiap aplikasi yang siap publish akan muncul di halaman ini dengan tautan repo dan download-nya.</p>
+<article class="card"><div class="tag">Segera</div><h3>🚀 Aplikasi berikutnya</h3>
+<p>Saya terus membuat aplikasi kecil baru. Setiap yang siap publish muncul di halaman ini dengan tautan repo dan download-nya.</p>
 <p><a href="https://github.com/suromadu">Ikuti di GitHub →</a></p></article>
+</div>
 </section>
-<footer>© Emon / suromadu · Dibangun dengan HTML statis, di-deploy di Vercel.<br>Proyek nonkomersial untuk belajar dan berbagi software.</footer>
-</main></body></html>
+
+<section id="catatan">
+<h2 class="title">Catatan Developer</h2>
+<p class="intro">Mini blog: cerita singkat di balik aplikasi-aplikasi di atas. Ketuk judul untuk membaca.</p>
+
+<details class="post"><summary>Membangun sistem warung yang saling terhubung <span class="meta">· RajaRasa</span></summary>
+<p>Awalnya hanya aplikasi kasir. Lalu pembeli ingin pesan langsung dari HP, jadi lahir aplikasi pemesanan dengan status pesanan. Supaya harga tidak pernah beda, menu dibuat satu sumber live yang dipakai kasir, aplikasi pembeli, dan bot WhatsApp sekaligus — ubah harga sekali, berubah di mana-mana. Struk yang diterima pembeli adalah gambar struk asli dari aplikasi kasir, bukan dibuat ulang. Update aplikasi pembeli dikirim lewat GitHub Releases, jadi pemakai dapat popup update otomatis.</p></details>
+
+<details class="post"><summary>Bot WhatsApp yang jujur dan aman <span class="meta">· WhatsApp Bot</span></summary>
+<p>Bot ini tidak pernah menyamar jadi saya. Saat saya sibuk, ia membalas dengan jujur bahwa itu balasan otomatis, lengkap dengan perintah untuk berhenti diganggu. Perintahnya utilitas sehari-hari: cuaca se-Jawa Timur, jadwal sholat, jadwal bioskop Surabaya yang lengkap sampai tengah malam, stiker, dan teks-ke-suara. Halaman publiknya hanya menampilkan status — QR dan sesi pairing tidak pernah diekspos, dan log tidak menyimpan isi chat.</p></details>
+
+<details class="post"><summary>The Bojo: fitur pasangan tanpa mengintip <span class="meta">· The Bojo</span></summary>
+<p>Aplikasi pasangan sering tergoda jadi alat pengintai. The Bojo memilih jalan sebaliknya: dua-duanya install terbuka, izin diberikan sendiri, lokasi bisa dimatikan kapan pun. Foto hanya yang dipilih pengirim untuk dibagikan; minta foto harus disetujui pasangan sebelum kamera terbuka. Video call-nya P2P asli — video langsung HP ke HP, server hanya meneruskan sinyal sambungan — lengkap dengan efek percantik ringan yang benar-benar terlihat di HP pasangan.</p></details>
+
+<details class="post"><summary>PulseEQ dan build di GitHub Actions <span class="meta">· PulseEQ</span></summary>
+<p>PulseEQ adalah pemutar musik Android dengan equalizer 5-band. Proyeknya dibangun di GitHub Actions, jadi setiap perubahan bisa menghasilkan APK yang siap diuji di HP. Pelajaran kecil dari preset Bass Boost: menaikkan bass dan preamp bersamaan memang terasa mantap, tapi gampang membuat suara pecah — preamp perlu diturunkan untuk memberi ruang.</p></details>
+
+<details class="post"><summary>Kenapa halaman ini statis <span class="meta">· Developer Page</span></summary>
+<p>Halaman ini sengaja statis: satu file HTML, tanpa backend, ringan dibuka dari HP, dan di-deploy ke Vercel dari repo GitHub. Portofolio dan catatan cukup hidup sebagai file — aplikasi baru tinggal ditambah sebagai kartu dan catatan baru. Sederhana itu fitur.</p></details>
+</section>
+
+<section id="keahlian">
+<h2 class="title">Keahlian &amp; Teknologi</h2>
+<p class="intro">Alat yang saya pakai sehari-hari untuk membangun dan merilis aplikasi di atas.</p>
+<div class="chips">
+<span class="chip">Android (Java/Kotlin)</span><span class="chip">WebView apps</span>
+<span class="chip">Node.js</span><span class="chip">Baileys / WhatsApp bot</span>
+<span class="chip">WebRTC P2P</span><span class="chip">HTML · CSS · JavaScript</span>
+<span class="chip">Vercel</span><span class="chip">GitHub Actions &amp; Releases</span>
+<span class="chip">REST API</span><span class="chip">Foreground service &amp; notifikasi</span>
+</div>
+</section>
+
+<footer>© Emon / suromadu · Portofolio statis, di-deploy di Vercel dari
+<a href="https://github.com/suromadu/developer-page">repo GitHub</a>.<br>
+Proyek nonkomersial untuk belajar dan berbagi software.</footer>
+</main>
+</body>
+</html>
