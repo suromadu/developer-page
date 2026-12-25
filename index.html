@@ -40,6 +40,9 @@ p.intro{color:var(--muted);line-height:1.65;margin:0 0 18px;max-width:720px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;
 box-shadow:0 10px 26px rgba(100,116,139,.10);transition:transform .18s ease,box-shadow .18s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(100,116,139,.16)}
+.card.featured{grid-column:1/-1;border:2px solid #f9a8d4;background:linear-gradient(145deg,rgba(255,255,255,.95),#fdf2f8 55%,#ecfeff)}
+.card.featured h3{font-size:26px}
+.card .links a{margin-right:16px}
 .tag{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--amber)}
 .card h3{margin:8px 0;color:var(--teal);font-size:21px}
 .card p{line-height:1.65;margin:0 0 12px}
@@ -85,6 +88,10 @@ footer{margin-top:48px;text-align:center;color:var(--muted);font-size:14px;line-
 <h2 class="title">Proyek &amp; Aplikasi</h2>
 <p class="intro">Semua dibangun bertahap, diuji di HP sungguhan, dan diperbaiki dari masukan pemakai. Sebagian open/public di GitHub.</p>
 <div class="grid">
+<article class="card featured"><div class="tag">Android · Web · Chat komunitas</div><h3>💬 Miggy</h3>
+<p>Aplikasi chat komunitas untuk Android dan web dengan satu akun dan koin yang sama: room chat, pesan pribadi, teman, feed, gift, toko koin dan kosmetik, level badge, leaderboard, sampai poker dan blackjack koin virtual. Fitur web dan Android dibuat setara, jadi bisa lanjut ngobrol dari mana saja.</p>
+<p class="links"><a href="https://miggychat.vercel.app">Buka Miggy web →</a><a href="https://github.com/suromadu/miggy/releases">Download APK Android →</a></p></article>
+
 <article class="card"><div class="tag">Android · Open source</div><h3>🎵 PulseEQ</h3>
 <p>Pemutar musik Android dengan equalizer 5-band dan preset seperti Bass Boost. Dibangun dan dirilis lewat GitHub Actions.</p>
 <p><a href="https://github.com/suromadu/PulseEQ">Repo PulseEQ →</a></p></article>
@@ -104,9 +111,6 @@ footer{margin-top:48px;text-align:center;color:var(--muted);font-size:14px;line-
 <p>Bot WhatsApp linked-device dengan perintah utilitas — cuaca, jadwal sholat, bioskop, stiker, teks-ke-suara — plus web proxy pribadi, berjalan 24 jam.</p>
 <p><a href="https://mybot.is-an.ai">mybot.is-an.ai →</a></p></article>
 
-<article class="card"><div class="tag">Segera</div><h3>🚀 Aplikasi berikutnya</h3>
-<p>Saya terus membuat aplikasi kecil baru. Setiap yang siap publish muncul di halaman ini dengan tautan repo dan download-nya.</p>
-<p><a href="https://github.com/suromadu">Ikuti di GitHub →</a></p></article>
 </div>
 </section>
 
