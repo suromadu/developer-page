@@ -118,6 +118,9 @@ footer{margin-top:48px;text-align:center;color:var(--muted);font-size:14px;line-
 <h2 class="title">Catatan Developer</h2>
 <p class="intro">Mini blog: cerita singkat di balik aplikasi-aplikasi di atas. Ketuk judul untuk membaca.</p>
 
+<details class="post"><summary>Miggy: satu akun untuk Android dan web <span class="meta">· Miggy</span></summary>
+<p>Miggy berawal sebagai aplikasi chat Android, lalu saya buat versi web-nya supaya bisa dibuka dari mana saja tanpa install. Kuncinya satu server yang sama: akun, koin, room, dan pesan pribadi di Android dan web adalah data yang sama, jadi pindah perangkat tidak mulai dari nol. Bagian tersulitnya menyamakan fitur di dua tempat — teman, feed, gift, toko koin dan kosmetik, leaderboard, level badge, sampai panel admin — tanpa membuat salah satunya tertinggal. Untuk game seperti poker dan blackjack, hasil dan koin dihitung di server, bukan di HP pemain, supaya tidak bisa dimanipulasi dari aplikasi. Pelajarannya: fitur baru tidak selesai saat tampilannya jadi, tapi saat perilakunya sama di Android dan web.</p></details>
+
 <details class="post"><summary>Membangun sistem warung yang saling terhubung <span class="meta">· RajaRasa</span></summary>
 <p>Awalnya hanya aplikasi kasir. Lalu pembeli ingin pesan langsung dari HP, jadi lahir aplikasi pemesanan dengan status pesanan. Supaya harga tidak pernah beda, menu dibuat satu sumber live yang dipakai kasir, aplikasi pembeli, dan bot WhatsApp sekaligus — ubah harga sekali, berubah di mana-mana. Struk yang diterima pembeli adalah gambar struk asli dari aplikasi kasir, bukan dibuat ulang. Update aplikasi pembeli dikirim lewat GitHub Releases, jadi pemakai dapat popup update otomatis.</p></details>
 
