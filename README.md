@@ -3,7 +3,7 @@
 Portofolio statis modern ala mini blog untuk aplikasi dan proyek software
 Emon (suromadu), developer indie dari Surabaya.
 
-Live: https://developer-page-dusky.vercel.app/
+Live: https://rss.is-a.dev/
 
 ## Isi halaman
 
